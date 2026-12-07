@@ -35,6 +35,8 @@ updates:
       # Ignore major version updates for now
       - dependency-name: '*'
         update-types: ['version-update:semver-major']
+      - dependency-name: '@playwright/test'
+        versions: ['1.65.0', '1.65.1', '1.65.2']
 
   # GitHub Actions
   - package-ecosystem: 'github-actions'
